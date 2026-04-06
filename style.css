@@ -30,7 +30,7 @@ body{
 header{
   background-image: url('./images/bg-header-mobile.png');
   background-repeat: no-repeat;
-  background-size: 375px;
+  background-size: 375px 375px;
   
 }
 h1{
